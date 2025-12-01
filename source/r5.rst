@@ -1,0 +1,14 @@
+5. Wnioski
+==========
+
+Dokument ten może być używany do ćwiczeń z zakresu edycji tekstu,
+formatowania tabel, oraz pracy z plikami Word w edytorach tekstowych.
+Użytkownicy mogą swobodnie modyfikować zawartość, dodawać własne sekcje
+lub usuwać istniejące elementy w zależności od potrzeb.
+
+|Od początkującego do eksperta - Twój przewodnik po karierze analityka
+danych - WSEI Kraków|
+
+.. |Od początkującego do eksperta - Twój przewodnik po karierze analityka danych - WSEI Kraków| image:: media/media/image1.jpeg
+   :width: 6in
+   :height: 4in

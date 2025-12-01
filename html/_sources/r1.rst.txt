@@ -1,0 +1,7 @@
+1. Wprowadzenie
+===============
+
+Celem niniejszego raportu jest przedstawienie przykładowych danych,
+które mogą posłużyć do ćwiczeń z edycji dokumentów tekstowych. Raport
+zawiera różne sekcje oraz tabele, które można modyfikować, dodawać lub
+usuwać w edytorze tekstu Vim.
